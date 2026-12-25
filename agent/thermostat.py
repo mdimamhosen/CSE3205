@@ -1,7 +1,4 @@
 
-import utils.http_session
-import utils.transport
-import utils.session
 def thermostat_agent(temperature):
     """
     Simple Reflex Agent that controls a heater based on temperature.
